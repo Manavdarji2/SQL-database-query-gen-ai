@@ -31,7 +31,7 @@ A store manager may ask:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Manavdarji2/SQL-database-query-gen-ai.git
+   git clone https://github.com/manav-darji-aiml/SQL-database-query-gen-ai.git
    ```
 
 2. Install dependencies:
